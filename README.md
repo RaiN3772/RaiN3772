@@ -109,7 +109,7 @@ Every project I take on runs on the same engineering platform: the standards, to
 
 ## By the numbers
 
-<img src="assets/impact.svg" width="100%" alt="7,883 commits since 2023 across 43 repositories. 4,126 contributions and 242 active days in the last 12 months. 7 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 4,401, Abu Dayya Farm 693, Abu Dayya Butcher 155, ARC 504, FROG 425, Rita 655. Languages: TypeScript 61.9%, Dart 27.2%, CSS 4.3%, JavaScript 2.7%.">
+<img src="assets/impact.svg" width="100%" alt="7,939 commits since 2023 across 43 repositories. 4,174 contributions and 243 active days in the last 12 months. 7 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 4,446, Abu Dayya Farm 702, Abu Dayya Butcher 157, ARC 504, FROG 425, Rita 655. Languages: TypeScript 61.6%, Dart 27.5%, CSS 4.3%, JavaScript 2.7%.">
 
 ## Toolbox
 
@@ -127,6 +127,8 @@ I fix the libraries my products run on.
 | [**Expo**](https://github.com/expo/expo/pull/45096) · ⭐ 53.9k | Run the notifications foreground handler on the main thread, fixing an iOS 16 crash |
 | [**Expo**](https://github.com/expo/expo/pull/51955) · ⭐ 53.9k | Keep tab content mounted when `hidden` changes on Android (expo-router native tabs) |
 | [**Expo**](https://github.com/expo/expo/pull/53668) · ⭐ 53.9k | Guard `axisBehavior` on the iOS 27.1 SDK, so the dev launcher builds on Xcode 27 |
+| [**Expo**](https://github.com/expo/expo/pull/54595) · ⭐ 53.9k | Load the image again only when `allowDownscaling` or `decodeFormat` changes on Android |
+| [**Expo**](https://github.com/expo/expo/pull/54596) · ⭐ 53.9k | Share one memory cache entry between views that do not downscale on Android |
 | [**MMKV (Tencent)**](https://github.com/Tencent/MMKV/pull/1693) · ⭐ 18.8k | Fix `importFrom()` into an encrypted instance freeing memory it doesn't own |
 | [**React Native Keyboard Controller**](https://github.com/kirillzyusko/react-native-keyboard-controller/pull/1695) · ⭐ 3.8k | Reset the keyboard offset once the keyboard fully closes in `KeyboardChatScrollView` |
 | [**Argent**](https://github.com/software-mansion/argent/pull/2004) · ⭐ 3.3k | Start the Android launcher activity with the MAIN action and its launcher category |
@@ -134,7 +136,7 @@ I fix the libraries my products run on.
 | [**Argent**](https://github.com/software-mansion/argent/pull/2041) · ⭐ 3.3k | Never bind a device ID that Metro doesn't list to the only other connected device |
 | [**op-sqlite**](https://github.com/OP-Engineering/op-sqlite/pull/484) · ⭐ 1.1k | Delete a database's `-wal`, `-shm` and `-journal` files in `delete()` |
 
-<sub>Plus 10 pull requests in review and 6 open bug reports in Expo, Reanimated, VisionCamera, React Native MMKV, Legend State and 3 more projects.</sub>
+<sub>Plus 9 pull requests in review and 6 open bug reports in Expo, Reanimated, VisionCamera, React Native MMKV, Legend State and 3 more projects.</sub>
 
 **Crashes I tracked down that maintainers fixed**
 
