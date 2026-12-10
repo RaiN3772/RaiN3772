@@ -62,6 +62,15 @@
 <p><sub>Private system, in daily use at the salon.</sub></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="assets/taksim-card.svg" width="50%" align="right" alt="Taksim, import back office">
+<h3>Taksim · import back office</h3>
+<p>Back office for a company that imports building materials and interior finishes and sells them locally. It follows goods from shared shipping containers, costed by the cubic metre, into warehouses, and on to counter, wholesale and contract sales paid in cash, by cheque or on credit.</p>
+<p><b>Designed and built:</b> an offline-first Arabic app for Android tablets and iOS, and its API: purchases and orders, stock that can never go below zero, client files with a contract per apartment, cheques by due date, staff pay, and branded PDF documents. Built to stay fast with 80,000 products.</p>
+<p><sub>Private system, used by the company's own staff.</sub></p>
+</td>
+</tr>
 </table>
 
 ## How I design systems
@@ -109,7 +118,7 @@ Every project I take on runs on the same engineering platform: the standards, to
 
 ## By the numbers
 
-<img src="assets/impact.svg" width="100%" alt="7,939 commits since 2023 across 43 repositories. 4,174 contributions and 243 active days in the last 12 months. 7 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 4,446, Abu Dayya Farm 702, Abu Dayya Butcher 157, ARC 504, FROG 425, Rita 655. Languages: TypeScript 61.6%, Dart 27.5%, CSS 4.3%, JavaScript 2.7%.">
+<img src="assets/impact.svg" width="100%" alt="9,419 commits since 2023 across 43 repositories. 5,292 contributions and 246 active days in the last 12 months. 8 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 5,618, Abu Dayya Farm 740, Abu Dayya Butcher 177, ARC 504, FROG 425, Rita 663, Taksim 1,194. Languages: TypeScript 60.4%, Dart 28.0%, CSS 4.2%, JavaScript 2.7%.">
 
 ## Toolbox
 
@@ -124,32 +133,34 @@ I fix the libraries my products run on.
 
 | Project | Change |
 |---|---|
-| [**Expo**](https://github.com/expo/expo/pull/45096) · ⭐ 53.9k | Run the notifications foreground handler on the main thread, fixing an iOS 16 crash |
-| [**Expo**](https://github.com/expo/expo/pull/51955) · ⭐ 53.9k | Keep tab content mounted when `hidden` changes on Android (expo-router native tabs) |
-| [**Expo**](https://github.com/expo/expo/pull/53668) · ⭐ 53.9k | Guard `axisBehavior` on the iOS 27.1 SDK, so the dev launcher builds on Xcode 27 |
-| [**Expo**](https://github.com/expo/expo/pull/54595) · ⭐ 53.9k | Load the image again only when `allowDownscaling` or `decodeFormat` changes on Android |
-| [**Expo**](https://github.com/expo/expo/pull/54596) · ⭐ 53.9k | Share one memory cache entry between views that do not downscale on Android |
+| [**Expo**](https://github.com/expo/expo/pull/45096) · ⭐ 54.1k | Run the notifications foreground handler on the main thread, fixing an iOS 16 crash |
+| [**Expo**](https://github.com/expo/expo/pull/51955) · ⭐ 54.1k | Keep tab content mounted when `hidden` changes on Android (expo-router native tabs) |
+| [**Expo**](https://github.com/expo/expo/pull/53668) · ⭐ 54.1k | Guard `axisBehavior` on the iOS 27.1 SDK, so the dev launcher builds on Xcode 27 |
+| [**Expo**](https://github.com/expo/expo/pull/54595) · ⭐ 54.1k | Load the image again only when `allowDownscaling` or `decodeFormat` changes on Android |
+| [**Expo**](https://github.com/expo/expo/pull/54596) · ⭐ 54.1k | Share one memory cache entry between views that do not downscale on Android |
 | [**MMKV (Tencent)**](https://github.com/Tencent/MMKV/pull/1693) · ⭐ 18.8k | Fix `importFrom()` into an encrypted instance freeing memory it doesn't own |
 | [**React Native Keyboard Controller**](https://github.com/kirillzyusko/react-native-keyboard-controller/pull/1695) · ⭐ 3.8k | Reset the keyboard offset once the keyboard fully closes in `KeyboardChatScrollView` |
-| [**Argent**](https://github.com/software-mansion/argent/pull/2004) · ⭐ 3.3k | Start the Android launcher activity with the MAIN action and its launcher category |
-| [**Argent**](https://github.com/software-mansion/argent/pull/2006) · ⭐ 3.3k | Keep the children of a zero-area view on a scroll window's edge in automated flows |
-| [**Argent**](https://github.com/software-mansion/argent/pull/2041) · ⭐ 3.3k | Never bind a device ID that Metro doesn't list to the only other connected device |
+| [**Argent**](https://github.com/software-mansion/argent/pull/2004) · ⭐ 3.4k | Start the Android launcher activity with the MAIN action and its launcher category |
+| [**Argent**](https://github.com/software-mansion/argent/pull/2006) · ⭐ 3.4k | Keep the children of a zero-area view on a scroll window's edge in automated flows |
+| [**Argent**](https://github.com/software-mansion/argent/pull/2041) · ⭐ 3.4k | Never bind a device ID that Metro doesn't list to the only other connected device |
+| [**Argent**](https://github.com/software-mansion/argent/pull/2239) · ⭐ 3.4k | Treat Android's `Status: timeout` as a started app when launching |
+| [**Argent**](https://github.com/software-mansion/argent/pull/2237) · ⭐ 3.4k | Stream every end-to-end run, so tests longer than 5 minutes aren't cut off |
 | [**op-sqlite**](https://github.com/OP-Engineering/op-sqlite/pull/484) · ⭐ 1.1k | Delete a database's `-wal`, `-shm` and `-journal` files in `delete()` |
 
-<sub>Plus 9 pull requests in review and 6 open bug reports in Expo, Reanimated, VisionCamera, React Native MMKV, Legend State and 3 more projects.</sub>
+<sub>Plus 7 pull requests in review and 5 open bug reports in Expo, Reanimated, VisionCamera, React Native MMKV, Legend State and 3 more projects.</sub>
 
 **Crashes I tracked down that maintainers fixed**
 
 | Project | Bug |
 |---|---|
-| [**Expo**](https://github.com/expo/expo/issues/44032) · ⭐ 53.9k | iOS crash in `ModuleRegistry.post(event:)` from unsynchronized dictionary access |
-| [**Expo**](https://github.com/expo/expo/issues/46106) · ⭐ 53.9k | `JavaScriptPromise.init` force-try traps the app on iOS (expo-modules-jsi) |
-| [**HeroUI**](https://github.com/heroui-inc/heroui/issues/6445) · ⭐ 31.3k | Table corners and pagination arrows render wrong in right-to-left layouts |
+| [**Expo**](https://github.com/expo/expo/issues/44032) · ⭐ 54.1k | iOS crash in `ModuleRegistry.post(event:)` from unsynchronized dictionary access |
+| [**Expo**](https://github.com/expo/expo/issues/46106) · ⭐ 54.1k | `JavaScriptPromise.init` force-try traps the app on iOS (expo-modules-jsi) |
+| [**HeroUI**](https://github.com/heroui-inc/heroui/issues/6445) · ⭐ 31.4k | Table corners and pagination arrows render wrong in right-to-left layouts |
 | [**VisionCamera**](https://github.com/margelo/react-native-vision-camera/issues/3916) · ⭐ 9.7k | iOS 26 crash in `capturePhoto` |
 | [**VisionCamera**](https://github.com/margelo/react-native-vision-camera/issues/3773) · ⭐ 9.7k | Race-condition crash in `HybridCameraSession.start()` |
 | [**React Native Video**](https://github.com/TheWidlarzGroup/react-native-video/issues/4844) · ⭐ 7.8k | iOS crash: `AVPlayer.replaceCurrentItem` called from background threads |
-| [**Argent**](https://github.com/software-mansion/argent/issues/1642) · ⭐ 3.3k | iOS flows read a text field as empty because the view hierarchy hides its value |
-| [**Argent**](https://github.com/software-mansion/argent/issues/2027) · ⭐ 3.3k | Screenshots from a physical Android phone on Linux froze after the first second (H.264 decoder flushed mid-stream) |
+| [**Argent**](https://github.com/software-mansion/argent/issues/1642) · ⭐ 3.4k | iOS flows read a text field as empty because the view hierarchy hides its value |
+| [**Argent**](https://github.com/software-mansion/argent/issues/2027) · ⭐ 3.4k | Screenshots from a physical Android phone on Linux froze after the first second (H.264 decoder flushed mid-stream) |
 | [**Unistyles**](https://github.com/jpudysz/react-native-unistyles/issues/1169) · ⭐ 3k | Generated header name collides with other Nitro modules and breaks iOS builds |
 | [**Unistyles**](https://github.com/jpudysz/react-native-unistyles/issues/1179) · ⭐ 3k | Reproducible heap corruption in `ShadowTreeManager::updateShadowTree` on iOS |
 <!-- upstream:end -->
