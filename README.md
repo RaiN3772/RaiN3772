@@ -63,12 +63,19 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/taksim-card.svg" width="50%" align="right" alt="Taksim, import back office">
+<td width="50%" valign="top">
+<img src="assets/taksim-card.svg" width="100%" alt="Taksim, import back office">
 <h3>Taksim · import back office</h3>
 <p>Back office for a company that imports building materials and interior finishes and sells them locally. It follows goods from shared shipping containers, costed by the cubic metre, into warehouses, and on to counter, wholesale and contract sales paid in cash, by cheque or on credit.</p>
 <p><b>Designed and built:</b> an offline-first Arabic app for Android tablets and iOS, and its API: purchases and orders, stock that can never go below zero, client files with a contract per apartment, cheques by due date, staff pay, and branded PDF documents. Built to stay fast with 80,000 products.</p>
 <p><sub>Private system, used by the company's own staff.</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/vet-card.svg" width="100%" alt="Veterinary clinic system">
+<h3>Veterinary clinic system</h3>
+<p>Practice management for veterinary centers that treat animals in the clinic and on visits to farms and homes. Arabic-first, and in daily use at the clinics.</p>
+<p><b>Designed and built:</b> a .NET API with real-time notifications and scheduled jobs, a clinic web app with a point of sale, an offline field app for doctors on visits, and a signed Windows app that reads results straight from the lab's blood and chemistry analyzers.</p>
+<p><sub>Private system, in daily use at the clinics.</sub></p>
 </td>
 </tr>
 </table>
@@ -118,7 +125,7 @@ Every project I take on runs on the same engineering platform: the standards, to
 
 ## By the numbers
 
-<img src="assets/impact.svg" width="100%" alt="9,419 commits since 2023 across 43 repositories. 5,292 contributions and 246 active days in the last 12 months. 8 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 5,618, Abu Dayya Farm 740, Abu Dayya Butcher 177, ARC 504, FROG 425, Rita 663, Taksim 1,194. Languages: TypeScript 60.4%, Dart 28.0%, CSS 4.2%, JavaScript 2.7%.">
+<img src="assets/impact.svg" width="100%" alt="10,227 commits since 2023 across 45 repositories. 5,858 contributions and 252 active days in the last 12 months. 9 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 6,307, Abu Dayya Farm 747, Abu Dayya Butcher 181, ARC 504, FROG 434, Rita 675, Taksim 1,227. Languages: TypeScript 59.5%, Dart 26.0%, CSS 3.8%, C# 3.6%.">
 
 ## Toolbox
 
