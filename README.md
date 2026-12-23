@@ -73,8 +73,8 @@
 <td width="50%" valign="top">
 <img src="assets/vet-card.svg" width="100%" alt="Veterinary clinic system">
 <h3>Veterinary clinic system</h3>
-<p>Practice management for veterinary centers that treat animals in the clinic and on visits to farms and homes. Arabic-first, and in daily use at the clinics.</p>
-<p><b>Designed and built:</b> a .NET API with real-time notifications and scheduled jobs, a clinic web app with a point of sale, an offline field app for doctors on visits, and a signed Windows app that reads results straight from the lab's blood and chemistry analyzers.</p>
+<p>Practice management for veterinary centers that treat animals in the clinic and on visits to farms and homes. One system covers visits, vaccinations, the lab, an animal hotel, stock, debts and the till. Arabic-first.</p>
+<p><b>Designed and built:</b> a .NET API with real-time notifications and scheduled jobs, a clinic web app with a point of sale, and a signed Windows app that reads results straight from the lab's blood and chemistry analyzers, prints invoices and receipts, and prepares PDFs to send on WhatsApp.</p>
 <p><sub>Private system, in daily use at the clinics.</sub></p>
 </td>
 </tr>
@@ -125,7 +125,7 @@ Every project I take on runs on the same engineering platform: the standards, to
 
 ## By the numbers
 
-<img src="assets/impact.svg" width="100%" alt="10,227 commits since 2023 across 45 repositories. 5,858 contributions and 252 active days in the last 12 months. 9 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 6,307, Abu Dayya Farm 747, Abu Dayya Butcher 181, ARC 504, FROG 434, Rita 675, Taksim 1,227. Languages: TypeScript 59.5%, Dart 26.0%, CSS 3.8%, C# 3.6%.">
+<img src="assets/impact.svg" width="100%" alt="11,172 commits since 2023 across 45 repositories. 6,608 contributions and 258 active days in the last 12 months. 9 products shipped, 2 apps on iOS and Android. Commits by product: Qutrek 6,783, Abu Dayya Farm 749, Abu Dayya Butcher 184, ARC 520, FROG 545, Rita 715, Taksim 1,290, Vet clinics 288. Languages: TypeScript 60.5%, Dart 24.5%, C# 4.5%, CSS 3.5%.">
 
 ## Toolbox
 
@@ -140,11 +140,11 @@ I fix the libraries my products run on.
 
 | Project | Change |
 |---|---|
-| [**Expo**](https://github.com/expo/expo/pull/45096) · ⭐ 54.1k | Run the notifications foreground handler on the main thread, fixing an iOS 16 crash |
-| [**Expo**](https://github.com/expo/expo/pull/51955) · ⭐ 54.1k | Keep tab content mounted when `hidden` changes on Android (expo-router native tabs) |
-| [**Expo**](https://github.com/expo/expo/pull/53668) · ⭐ 54.1k | Guard `axisBehavior` on the iOS 27.1 SDK, so the dev launcher builds on Xcode 27 |
-| [**Expo**](https://github.com/expo/expo/pull/54595) · ⭐ 54.1k | Load the image again only when `allowDownscaling` or `decodeFormat` changes on Android |
-| [**Expo**](https://github.com/expo/expo/pull/54596) · ⭐ 54.1k | Share one memory cache entry between views that do not downscale on Android |
+| [**Expo**](https://github.com/expo/expo/pull/45096) · ⭐ 54.3k | Run the notifications foreground handler on the main thread, fixing an iOS 16 crash |
+| [**Expo**](https://github.com/expo/expo/pull/51955) · ⭐ 54.3k | Keep tab content mounted when `hidden` changes on Android (expo-router native tabs) |
+| [**Expo**](https://github.com/expo/expo/pull/53668) · ⭐ 54.3k | Guard `axisBehavior` on the iOS 27.1 SDK, so the dev launcher builds on Xcode 27 |
+| [**Expo**](https://github.com/expo/expo/pull/54595) · ⭐ 54.3k | Load the image again only when `allowDownscaling` or `decodeFormat` changes on Android |
+| [**Expo**](https://github.com/expo/expo/pull/54596) · ⭐ 54.3k | Share one memory cache entry between views that do not downscale on Android |
 | [**MMKV (Tencent)**](https://github.com/Tencent/MMKV/pull/1693) · ⭐ 18.8k | Fix `importFrom()` into an encrypted instance freeing memory it doesn't own |
 | [**React Native Keyboard Controller**](https://github.com/kirillzyusko/react-native-keyboard-controller/pull/1695) · ⭐ 3.8k | Reset the keyboard offset once the keyboard fully closes in `KeyboardChatScrollView` |
 | [**Argent**](https://github.com/software-mansion/argent/pull/2004) · ⭐ 3.4k | Start the Android launcher activity with the MAIN action and its launcher category |
@@ -160,9 +160,9 @@ I fix the libraries my products run on.
 
 | Project | Bug |
 |---|---|
-| [**Expo**](https://github.com/expo/expo/issues/44032) · ⭐ 54.1k | iOS crash in `ModuleRegistry.post(event:)` from unsynchronized dictionary access |
-| [**Expo**](https://github.com/expo/expo/issues/46106) · ⭐ 54.1k | `JavaScriptPromise.init` force-try traps the app on iOS (expo-modules-jsi) |
-| [**HeroUI**](https://github.com/heroui-inc/heroui/issues/6445) · ⭐ 31.4k | Table corners and pagination arrows render wrong in right-to-left layouts |
+| [**Expo**](https://github.com/expo/expo/issues/44032) · ⭐ 54.3k | iOS crash in `ModuleRegistry.post(event:)` from unsynchronized dictionary access |
+| [**Expo**](https://github.com/expo/expo/issues/46106) · ⭐ 54.3k | `JavaScriptPromise.init` force-try traps the app on iOS (expo-modules-jsi) |
+| [**HeroUI**](https://github.com/heroui-inc/heroui/issues/6445) · ⭐ 31.5k | Table corners and pagination arrows render wrong in right-to-left layouts |
 | [**VisionCamera**](https://github.com/margelo/react-native-vision-camera/issues/3916) · ⭐ 9.7k | iOS 26 crash in `capturePhoto` |
 | [**VisionCamera**](https://github.com/margelo/react-native-vision-camera/issues/3773) · ⭐ 9.7k | Race-condition crash in `HybridCameraSession.start()` |
 | [**React Native Video**](https://github.com/TheWidlarzGroup/react-native-video/issues/4844) · ⭐ 7.8k | iOS crash: `AVPlayer.replaceCurrentItem` called from background threads |
