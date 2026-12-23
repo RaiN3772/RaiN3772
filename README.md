@@ -19,8 +19,8 @@
 <td width="50%" valign="top">
 <a href="https://frog.ps"><img src="assets/frog-og.png" width="100%" alt="FROG"></a>
 <h3><a href="https://frog.ps">FROG</a></h3>
-<p>Booking platform for barbers, nail studios, spas and makeup artists in Bethlehem and Beit Sahour. Customers see the times that are actually free, book in a few taps and pay at the shop.</p>
-<p><b>Designed and built:</b> booking API with location search and background workers, iOS and Android app, admin portal, website.</p>
+<p>Booking platform for barbers, nail studios, spas and makeup artists in Bethlehem and Beit Sahour. Customers see the times that are actually free and book in a few taps.</p>
+<p><b>Designed and built:</b> booking API with location search and background workers, card and Apple Pay payments with refunds and disputes, iOS and Android app, admin portal, website.</p>
 <p><a href="https://apps.apple.com/us/app/frog-ps/id6806606496"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a> <a href="https://play.google.com/store/apps/details?id=com.frog.ps"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a></p>
 </td>
 <td width="50%" valign="top">
@@ -58,7 +58,7 @@
 <img src="assets/rita-card.svg" width="100%" alt="Rita, salon point of sale">
 <h3>Rita · salon point of sale</h3>
 <p>A desktop till for a salon that runs the whole counter: services and products, prices per stylist, commissions and payouts, schedules, and a loyalty program. A second screen faces the client, showing the menu, a product shelf and a 3D prize wheel tuned to run smoothly on the salon's own hardware.</p>
-<p><b>Designed and built:</b> the API with role-based permissions and a full audit log, and the desktop app wired to the card terminal, receipt printer and client display, each with a live status light. It updates itself from a release pipeline, and the data is backed up encrypted every night.</p>
+<p><b>Designed and built:</b> the API with role-based permissions and a full audit log, and the desktop app wired to the card terminal, receipt printer and client display, each with a live status light. It updates itself from a release pipeline.</p>
 <p><sub>Private system, in daily use at the salon.</sub></p>
 </td>
 </tr>
